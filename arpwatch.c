@@ -952,7 +952,7 @@ die(int signo)
 {
 	lg(LOG_DEBUG, "exiting");
 	checkpoint(0);
-	exit(1);
+	exit(0);
 }
 
 void
